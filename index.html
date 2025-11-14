@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr Mohamed - خدمات البرمجة</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .service {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        a.btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a.btn:hover {
+            background-color: #0056b3;
+        }
+        form {
+            margin-top: 40px;
+            display: inline-block;
+            text-align: left;
+            max-width: 400px;
+            width: 100%;
+        }
+        form input, form textarea, form button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        form button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        form button:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+    <h1>مرحبا بك في Dr Mohamed</h1>
+    <p>خدمات البرمجة المتاحة للحجز والتحميل مباشرة</p>
+
+    <!-- خدمة برمجة -->
+    <div class="service">
+        <h2>خدمة تطوير موقع ويب</h2>
+        <p>استلم ملفات مشروع تطوير موقع ويب جاهزة للتحميل.</p>
+        <!-- ضع هنا رابط Google Drive المباشر -->
+        <a class="btn" href="https://drive.google.com/uc?export=download&id=YOUR_FILE_ID" target="_blank">
+            تحميل الخدمة
+        </a>
+    </div>
+
+    <!-- نموذج حجز الخدمة -->
+    <form action="mailto:mohamedabdulnabi767@gmail.com" method="post" enctype="text/plain">
+        <h3>احجز خدمتك الآن</h3>
+        <label>الاسم:</label>
+        <input type="text" name="name" required>
+
+        <label>البريد الإلكتروني:</label>
+        <input type="email" name="email" required>
+
+        <label>الخدمة المطلوبة:</label>
+        <textarea name="service" required></textarea>
+
+        <label>رقم الهاتف:</label>
+        <input type="tel" name="phone" required>
+
+        <button type="submit">إرسال الحجز</button>
+    </form>
+</body>
+</html>
